@@ -44,6 +44,7 @@ Cada carpeta corresponde a un artículo y tiene un README con el enlace a la exp
 | 2026-11-18 | [El ESP32 no aparece en el puerto USB: causas y soluciones paso a paso](esp32-no-aparece-puerto-usb/) | 1 |
 | 2026-11-20 | [ESP32 con batería: sueño profundo (deep sleep) y cómo calcular cuánto dura](esp32-bateria-deep-sleep/) | 3 |
 | 2026-11-23 | [Servidor web en ESP32: controlar un LED desde el navegador con WebServer.h](servidor-web-esp32/) | 3 |
+| 2026-11-26 | [ESP32 publica en MQTT pero no llega a AWS IoT: causas y solución](esp32-mqtt-publish-no-llega-aws-iot/) | 4 |
 
 ## Cómo usarlo
 
