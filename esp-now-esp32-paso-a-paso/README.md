@@ -1,8 +1,8 @@
-# ESP-NOW paso a paso: enviar órdenes entre ESP32 con confirmación
+# ESP-NOW paso a paso: cómo pasar datos de un ESP32 a otro sin router
 
-Código del artículo **[ESP-NOW paso a paso: enviar órdenes entre ESP32 con confirmación](https://iot.gripe/blog/esp-now-esp32-paso-a-paso)**, publicado en [iot.gripe](https://iot.gripe).
+Código del artículo **[ESP-NOW paso a paso: cómo pasar datos de un ESP32 a otro sin router](https://iot.gripe/blog/esp-now-esp32-paso-a-paso)**, publicado en [iot.gripe](https://iot.gripe).
 
-Cómo comunicar un ESP32 hub con varios nodos por ESP-NOW: el canal compartido, un mensaje con estructura propia, confirmación con tiempo de espera, límites y errores comunes.
+Cómo pasar datos de un ESP a otro con ESP-NOW, sin router ni internet: código de emisor y receptor, el canal compartido, un mensaje con estructura propia, confirmación con tiempo de espera, límites y errores comunes.
 
 | Archivo | Sección del artículo |
 | --- | --- |

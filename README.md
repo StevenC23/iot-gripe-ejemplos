@@ -9,7 +9,7 @@ Cada carpeta corresponde a un artículo y tiene un README con el enlace a la exp
 | 2026-09-30 | [Arquitectura de una casa inteligente con ESP32 y AWS: las piezas y cómo encajan](arquitectura-casa-inteligente-esp32-aws/) | 1 |
 | 2026-10-01 | [ESP32-S3 vs ESP32-C3: diferencias y cuál elegir (tabla)](esp32-s3-vs-esp32-c3/) | 3 |
 | 2026-10-02 | [Conectar un ESP32 a AWS IoT Core paso a paso](conectar-esp32-aws-iot-core/) | 9 |
-| 2026-10-03 | [ESP-NOW paso a paso: enviar órdenes entre ESP32 con confirmación](esp-now-esp32-paso-a-paso/) | 3 |
+| 2026-10-03 | [ESP-NOW paso a paso: cómo pasar datos de un ESP32 a otro sin router](esp-now-esp32-paso-a-paso/) | 3 |
 | 2026-10-04 | [Device Shadow en AWS IoT: estado deseado y reportado con un ESP32](device-shadow-aws-iot-esp32/) | 4 |
 | 2026-10-04 | [NVS y Preferences en ESP32: guardar configuración que sobrevive cortes](nvs-preferences-esp32/) | 5 |
 | 2026-10-05 | [DynamoDB para IoT: cómo modelar dispositivos y lecturas de sensores](dynamodb-datos-iot/) | 3 |
@@ -45,6 +45,7 @@ Cada carpeta corresponde a un artículo y tiene un README con el enlace a la exp
 | 2026-11-20 | [ESP32 con batería: sueño profundo (deep sleep) y cómo calcular cuánto dura](esp32-bateria-deep-sleep/) | 3 |
 | 2026-11-23 | [Servidor web en ESP32: controlar un LED desde el navegador con WebServer.h](servidor-web-esp32/) | 3 |
 | 2026-11-26 | [ESP32 publica en MQTT pero no llega a AWS IoT: causas y solución](esp32-mqtt-publish-no-llega-aws-iot/) | 4 |
+| 2026-11-30 | [ESP-NOW no funciona: 9 causas y cómo solucionarlas](esp-now-no-funciona/) | 4 |
 
 ## Cómo usarlo
 

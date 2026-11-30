@@ -2,7 +2,7 @@
 
 Código del artículo **[ESP32 pinout: pines del DevKit y cuál usar (30 y 38 pines)](https://iot.gripe/blog/pinout-esp32-devkit-explicado)**, publicado en [iot.gripe](https://iot.gripe).
 
-ESP32 pinout y pines del DevKitC de 30 y 38 pines (esp32 pin out): pines solo de entrada, flash, arranque, ADC1 frente a ADC2, DAC, táctiles, I2C, SPI y UART, con pines seguros.
+ESP32 pinout con diagrama de 30 pines (DevKit V1, ESP32S) y de 38 pines (DevKitC): pines solo de entrada, flash, arranque, ADC1 frente a ADC2, DAC, táctiles, I2C, SPI y UART, con pines seguros.
 
 | Archivo | Sección del artículo |
 | --- | --- |
