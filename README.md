@@ -46,6 +46,7 @@ Cada carpeta corresponde a un artículo y tiene un README con el enlace a la exp
 | 2026-11-23 | [Servidor web en ESP32: controlar un LED desde el navegador con WebServer.h](servidor-web-esp32/) | 3 |
 | 2026-11-26 | [ESP32 publica en MQTT pero no llega a AWS IoT: causas y solución](esp32-mqtt-publish-no-llega-aws-iot/) | 4 |
 | 2026-11-30 | [ESP-NOW no funciona: 9 causas y cómo solucionarlas](esp-now-no-funciona/) | 4 |
+| 2026-12-07 | [ESP32-C3 se desconecta de AWS IoT con CLIENT_ERROR: falta de stack en loop()](esp32-c3-stack-loop-client-error/) | 2 |
 
 ## Cómo usarlo
 
