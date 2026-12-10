@@ -1,0 +1,11 @@
+docs/
+├── 00-indice.md
+├── 01-vision-nicho-mvp.md
+├── 02-wallet-y-proximidad.md
+├── 03-visitas-antifraude.md
+├── 04-arquitectura-decisiones.md
+├── 05-modelo-datos-multitenant.md
+├── 06-apis.md
+├── 08-seguridad-privacidad.md
+├── 09-negocio-costos.md
+└── ...

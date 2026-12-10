@@ -1,0 +1,2 @@
+| Síntoma | Causa | Solución |
+| logout devolvía 401 | la ruta exigía un JWT que podía estar vencido | logout público: solo revoca el refresh que el llamante ya tiene |
