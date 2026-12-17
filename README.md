@@ -49,6 +49,7 @@ Cada carpeta corresponde a un artículo y tiene un README con el enlace a la exp
 | 2026-12-07 | [ESP32-C3 se desconecta de AWS IoT con CLIENT_ERROR: falta de stack en loop()](esp32-c3-stack-loop-client-error/) | 2 |
 | 2026-12-10 | [Desarrollo guiado por especificaciones con IA: docs, backlog, roles y bitácora](desarrollo-guiado-especificaciones-ia/) | 2 |
 | 2026-12-14 | [Mosquitto vs AWS IoT Core: qué broker MQTT usar en tu proyecto](mosquitto-vs-aws-iot-core/) | 2 |
+| 2026-12-17 | [Monolito modular con Spring Boot 3 y Spring Modulith](monolito-modular-spring-boot-modulith/) | 7 |
 
 ## Cómo usarlo
 

@@ -1,0 +1,11 @@
+com.ejemplo.fidelidad
+├── identity      → empleados, login, tokens
+├── businesses    → negocios y sedes
+├── loyalty       → programas y premios (el catálogo)
+├── cards         → tarjetas y premios ganados
+├── visits        → registro y anulación de visitas
+├── wallet        → Google Wallet y Apple Wallet
+├── outbox        → eventos pendientes y su worker
+├── audit         → registro de auditoría
+├── campaigns     → campañas por Wallet
+└── analytics     → métricas del panel
