@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/fidelidad
+    username: fidelidad_app
+  flyway:
+    url: jdbc:postgresql://db:5432/fidelidad
+    user: fidelidad_owner
