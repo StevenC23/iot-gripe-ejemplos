@@ -52,6 +52,7 @@ Cada carpeta corresponde a un artículo y tiene un README con el enlace a la exp
 | 2026-12-17 | [Monolito modular con Spring Boot 3 y Spring Modulith](monolito-modular-spring-boot-modulith/) | 7 |
 | 2026-12-21 | [ESP-NOW con más de 20 dispositivos: por qué falla esp_now_add_peer y qué hacer](esp-now-limite-20-dispositivos/) | 4 |
 | 2026-12-24 | [Multi-tenant en PostgreSQL con Row-Level Security y Flyway](multi-tenant-postgresql-row-level-security/) | 6 |
+| 2026-12-31 | [Autenticación en Spring Boot: JWT para empleados y una tarjeta sin contraseña](jwt-spring-boot-empleados-tarjeta-sin-contrasena/) | 2 |
 
 ## Cómo usarlo
 
